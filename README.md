@@ -1,12 +1,12 @@
 # US Consulting Jobs
 
-Open consulting roles at US employers: 19 consulting roles at 14 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=consulting).** Last updated 2026-12-23.
+Open consulting roles at US employers: 23 consulting roles at 17 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=consulting).** Last updated 2026-12-24.
 
-All 19 are listed below. Browse the newest on [warmada.com/jobs/consulting](https://warmada.com/jobs/consulting?utm_source=github&utm_medium=list&utm_campaign=consulting).
+All 23 are listed below. Browse the newest on [warmada.com/jobs/consulting](https://warmada.com/jobs/consulting?utm_source=github&utm_medium=list&utm_campaign=consulting).
 
-**By city:** New York (4) · San Francisco (1) · Seattle (1) · Chicago (2) · Los Angeles (1) · Dallas (2) · Houston (1) · Philadelphia (1) · Remote (4) · Elsewhere in the US (2)
+**By city:** New York (4) · San Francisco (1) · Seattle (1) · Chicago (2) · Los Angeles (1) · Dallas (2) · Houston (1) · Philadelphia (1) · Remote (6) · Elsewhere in the US (4)
 
-**How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, Eightfold, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when keywords in its title match consulting, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
+**How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when keywords in its title match consulting, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
@@ -35,7 +35,7 @@ A bad listing? Email hello@warmada.com with the link.
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
-| [Salesforce](https://warmada.com/companies/salesforce?utm_source=github&utm_medium=list&utm_campaign=consulting) | Business Consultant 7 | Illinois - Chicago | Dec 19 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Business-Consultant-7_JR373261) · [Find the hiring manager](https://warmada.com/job/salesforce-business-consultant-7-b1da7596-9d53-4b3d-978e-6f995983290c?utm_source=github&utm_medium=list&utm_campaign=consulting) |
+| [Accenture](https://warmada.com/companies/accenture?utm_source=github&utm_medium=list&utm_campaign=consulting) | Finance AI Value Strategy Consultant | Chicago, Accenture Tower, Corp | Dec 24 | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chicago-Accenture-Tower-Corp/Finance-AI-Value-Strategy-Consultant_R00352373) · [Find the hiring manager](https://warmada.com/job/accenture-finance-ai-value-strategy-consultant-4c281666-5271-485e-9e79-92ff8d7cef87?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 | Reach3 Insights | Research Consultant | Chicago, IL or remote | Dec 15 | [Apply](https://job-boards.greenhouse.io/reach3insights/jobs/5510825008) · [Find the hiring manager](https://warmada.com/job/reach3-insights-research-consultant-b799cbdf-d275-4fa9-ba99-299c504f2883?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 
 ## Los Angeles (1)
@@ -63,18 +63,22 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Accenture](https://warmada.com/companies/accenture?utm_source=github&utm_medium=list&utm_campaign=consulting) | MES Consultant \| Siemens Opcenter Execution Pharma | Philadelphia, 2001 Market St, Corp | Dec 18 | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Philadelphia-2001-Market-St-Corp/MES-Consultant---Siemens-Opcenter-Execution-Pharma_R00381827) · [Find the hiring manager](https://warmada.com/job/accenture-mes-consultant-siemens-opcenter-execution-pharma-e0a9843d-3675-4de3-84e0-ab2c18794d8f?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 
-## Remote (4)
+## Remote (6)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [CannonDesign](https://warmada.com/companies/cannondesign?utm_source=github&utm_medium=list&utm_campaign=consulting) | Sr. Consultant - Smart Buildings | United States - Remote | Dec 24 | [Apply](http://www.cannondesign.com/careers/?gh_jid=8999417002) · [Find the hiring manager](https://warmada.com/job/cannondesign-sr-consultant-smart-buildings-c90db3b4-aad1-4c73-9cfa-c17f6cd9d11f?utm_source=github&utm_medium=list&utm_campaign=consulting) |
+| [Payscale](https://warmada.com/companies/payscale?utm_source=github&utm_medium=list&utm_campaign=consulting) | Compensation Consultant | Remote-United States | Dec 23 | [Apply](https://jobs.ashbyhq.com/Payscale/d6e9149f-777c-403b-be6a-9524e9a8ed11) · [Find the hiring manager](https://warmada.com/job/payscale-compensation-consultant-a34754e5-4550-4094-936f-e8f46601136e?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 | Marketing Architects | YouTube &amp; DV360 Media Consultant | United States | Dec 22 | [Apply](https://jobs.ashbyhq.com/markarch/01d9ec51-c36b-402e-8dd6-ce2c39d146d5) · [Find the hiring manager](https://warmada.com/job/marketing-architects-youtube-and-dv360-media-consultant-dda85556-fbe0-4650-91f0-cd4cc2f7c68e?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 | [Nest Health](https://warmada.com/companies/nest-health?utm_source=github&utm_medium=list&utm_campaign=consulting) | PR &amp; Corporate Communications Consultant (Fractional) | Remote US | Dec 22 | [Apply](https://jobs.ashbyhq.com/nest-health/c7dac8fa-9f66-4dac-a2c8-169cb43c4320) · [Find the hiring manager](https://warmada.com/job/nest-health-pr-and-corporate-communications-consultant-fractional-abedd88e-9628-45b3-bad7-3c0901816b6f?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 | [Ensono](https://warmada.com/companies/ensono?utm_source=github&utm_medium=list&utm_campaign=consulting) | Senior Java Consultant | Remote - United States | Dec 21 | [Apply](https://ensono.com/company/careers/jobs-board/?gh_jid=4765358005) · [Find the hiring manager](https://warmada.com/job/ensono-senior-java-consultant-5c078430-8804-4170-9cad-e519c8b6f4f2?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 | [Kelly Services](https://warmada.com/companies/kelly-services?utm_source=github&utm_medium=list&utm_campaign=consulting) | Sr. Change Management Consultant | United States-Michigan-Remote | Dec 19 | [Apply](https://kellyservices.wd503.myworkdayjobs.com/corporatecareers-kellyservices-com/job/United-States-Michigan-Remote/Sr-Change-Management-Consultant_JR100953-1) · [Find the hiring manager](https://warmada.com/job/kelly-services-sr-change-management-consultant-74e029ac-5bbb-4d2e-b754-3ccf3194f059?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 
-## Elsewhere in the US (2)
+## Elsewhere in the US (4)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [TELUS Digital](https://warmada.com/companies/telus-digital?utm_source=github&utm_medium=list&utm_campaign=consulting) | Senior Business Strategist (Consulting) | Columbus, OH; Charlottesville, VA; Durham, NC | Dec 24 | [Apply](https://jobs.ashbyhq.com/telus-digital/210b4cd9-d787-44c2-95ee-c01004b0b2bd) · [Find the hiring manager](https://warmada.com/job/telus-digital-senior-business-strategist-consulting-7366bc36-a5e7-4100-afea-a16be5d0db00?utm_source=github&utm_medium=list&utm_campaign=consulting) |
+| [BILL](https://warmada.com/companies/bill?utm_source=github&utm_medium=list&utm_campaign=consulting) | People Technology Consultant, Staff | United States | Dec 23 | [Apply](https://www.bill.com/job?6301448004&gh_jid=6301448004) · [Find the hiring manager](https://warmada.com/job/bill-people-technology-consultant-staff-edd5e3bc-91ca-4469-b2f0-01e0dcc330c9?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 | [Kelly Services](https://warmada.com/companies/kelly-services?utm_source=github&utm_medium=list&utm_campaign=consulting) | Associate Vice President, Health and Wellness Executive Search &amp; Consulting | Troy, MI | Dec 22 | [Apply](https://kellyservices.wd503.myworkdayjobs.com/corporatecareers-kellyservices-com/job/Troy-MI/Associate-Vice-President--Health-and-Wellness-Executive-Search---Consulting_JR101035) · [Find the hiring manager](https://warmada.com/job/kelly-services-associate-vice-president-health-and-wellness-executive-search-and-7d80b72b-10c1-4af3-9316-b814556306d4?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 | Alpha Financial Markets Consulting | Manager - Data &amp; AI Strategy Consulting | United States | Dec 10 | [Apply](https://job-boards.greenhouse.io/alphafmcroles/jobs/8981174002) · [Find the hiring manager](https://warmada.com/job/alpha-financial-markets-consulting-manager-data-and-ai-strategy-consulting-96cabd09-6af3-4414-b0fd-2617832803ca?utm_source=github&utm_medium=list&utm_campaign=consulting) |
