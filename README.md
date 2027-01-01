@@ -1,10 +1,10 @@
 # US Consulting Jobs
 
-Open consulting roles at US employers: 33 consulting roles at 18 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=consulting).** Last updated 2026-12-31.
+Open consulting roles at US employers: 30 consulting roles at 18 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=consulting).** Last updated 2027-01-01.
 
-All 33 are listed below. Browse the newest on [warmada.com/jobs/consulting](https://warmada.com/jobs/consulting?utm_source=github&utm_medium=list&utm_campaign=consulting).
+All 30 are listed below. Browse the newest on [warmada.com/jobs/consulting](https://warmada.com/jobs/consulting?utm_source=github&utm_medium=list&utm_campaign=consulting).
 
-**By city:** New York (2) · San Francisco (1) · Seattle (1) · Chicago (7) · Los Angeles (1) · Atlanta (1) · Dallas (2) · Houston (2) · Philadelphia (1) · Remote (8) · Elsewhere in the US (7)
+**By city:** New York (2) · San Francisco (1) · Seattle (1) · Chicago (6) · Los Angeles (1) · Atlanta (1) · Dallas (1) · Houston (1) · Remote (9) · Elsewhere in the US (7)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when keywords in its title match consulting, so one can land on the wrong list. A posting that names several cities is listed under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -29,7 +29,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | Pariveda | Director, Technology and Business Consulting | Seattle, Washington, United States | Dec 18 | [Apply](https://jobs.ashbyhq.com/pariveda/b37b3eef-4186-4897-bf31-5ddf4948f810) · [Find the hiring manager](https://warmada.com/job/pariveda-director-technology-and-business-consulting-f5d16a4a-98f7-4462-a446-af79f3fe9c51?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 
-## Chicago (7)
+## Chicago (6)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -39,7 +39,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Huron](https://warmada.com/companies/huron?utm_source=github&utm_medium=list&utm_campaign=consulting) | Digital Consulting Manager, Oracle Cloud PPM &amp; Grants | Chicago - 550 Van Buren | Dec 24 | [Apply](https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Digital-Consulting-Manager--Oracle-Cloud-PPM---Grants_JR-0015871) · [Find the hiring manager](https://warmada.com/job/huron-digital-consulting-manager-oracle-cloud-ppm-and-grants-132c8a17-e432-4adf-9ad0-56c33fee8f22?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 | [Huron](https://warmada.com/companies/huron?utm_source=github&utm_medium=list&utm_campaign=consulting) | Consulting Associate - Healthcare, Performance Improvement | Chicago - 550 Van Buren | Dec 24 | [Apply](https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Consulting-Associate---Healthcare--Performance-Improvement_JR-0017586) · [Find the hiring manager](https://warmada.com/job/huron-consulting-associate-healthcare-performance-improvement-41cac7e4-cd76-4398-82cf-a48d6f068a2e?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 | [Huron](https://warmada.com/companies/huron?utm_source=github&utm_medium=list&utm_campaign=consulting) | Epic MyChart Senior Consultant | Chicago - 550 Van Buren | Dec 22 | [Apply](https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Epic-MyChart-Senior-Consultant_JR-0017566) · [Find the hiring manager](https://warmada.com/job/huron-epic-mychart-senior-consultant-7669d39f-6c15-49da-8357-cab73b5b2f08?utm_source=github&utm_medium=list&utm_campaign=consulting) |
-| [Huron](https://warmada.com/companies/huron?utm_source=github&utm_medium=list&utm_campaign=consulting) | Digital Consulting Manager, Oracle PPM | Chicago - 550 Van Buren | Dec 18 | [Apply](https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Digital-Consulting-Manager--Oracle-PPM_JR-0017436-1) · [Find the hiring manager](https://warmada.com/job/huron-digital-consulting-manager-oracle-ppm-e7409251-b338-4415-b2a9-fbdc889eb6ae?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 
 ## Los Angeles (1)
 
@@ -53,30 +52,23 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Ryan](https://warmada.com/companies/ryan?utm_source=github&utm_medium=list&utm_campaign=consulting) | Excise Tax Consultant | Atlanta GA | Dec 23 | [Apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Atlanta/Excise-Tax-Consultant_R0020268-1) · [Find the hiring manager](https://warmada.com/job/ryan-excise-tax-consultant-2acf63ba-5bab-4f99-9876-206e41334525?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 
-## Dallas (2)
+## Dallas (1)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Ryan](https://warmada.com/companies/ryan?utm_source=github&utm_medium=list&utm_campaign=consulting) | Consultant, Credits and Incentives Consulting | Dallas TX | Dec 31 | [Apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Dallas/Senior-Consultant--Credits-and-Incentives-Consulting_R0020950-1) · [Find the hiring manager](https://warmada.com/job/ryan-consultant-credits-and-incentives-consulting-9fc714f1-e7b6-477c-8a73-e3e08801d663?utm_source=github&utm_medium=list&utm_campaign=consulting) |
-| Kearney | Senior Consultant, Kearney Activate - Prokura | Dallas | Dec 18 | [Apply](https://kearney.wd504.myworkdayjobs.com/External/job/Dallas/Senior-Consultant--Kearney-Activate---Prokura_JR100787) · [Find the hiring manager](https://warmada.com/job/kearney-senior-consultant-kearney-activate-prokura-241b5ea4-7b3d-423a-912d-ab27d8c5c6d5?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 
-## Houston (2)
+## Houston (1)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Ryan](https://warmada.com/companies/ryan?utm_source=github&utm_medium=list&utm_campaign=consulting) | Senior Consultant, Historic Tax Credits | Houston TX | Dec 29 | [Apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Houston/Senior-Consultant--Historic-Tax-Credits_R0019833-1) · [Find the hiring manager](https://warmada.com/job/ryan-senior-consultant-historic-tax-credits-a76613e9-ffbf-4547-9e7f-d71918fdb324?utm_source=github&utm_medium=list&utm_campaign=consulting) |
-| [Accenture](https://warmada.com/companies/accenture?utm_source=github&utm_medium=list&utm_campaign=consulting) | Workday Financials (Record to Report) Consultant | TX - Houston | Dec 18 | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/TX---Houston/Workday-Financials--Record-to-Report--Consultant_R00364230) · [Find the hiring manager](https://warmada.com/job/accenture-workday-financials-record-to-report-consultant-a5354326-15c1-4508-a18e-b3bab7ea55e8?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 
-## Philadelphia (1)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| [Accenture](https://warmada.com/companies/accenture?utm_source=github&utm_medium=list&utm_campaign=consulting) | MES Consultant \| Siemens Opcenter Execution Pharma | Philadelphia, 2001 Market St, Corp | Dec 18 | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Philadelphia-2001-Market-St-Corp/MES-Consultant---Siemens-Opcenter-Execution-Pharma_R00381827) · [Find the hiring manager](https://warmada.com/job/accenture-mes-consultant-siemens-opcenter-execution-pharma-e0a9843d-3675-4de3-84e0-ab2c18794d8f?utm_source=github&utm_medium=list&utm_campaign=consulting) |
-
-## Remote (8)
+## Remote (9)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [MeridianLink](https://warmada.com/companies/meridianlink?utm_source=github&utm_medium=list&utm_campaign=consulting) | Data Analytics Consultant | US Remote | Dec 31 | [Apply](https://jobs.ashbyhq.com/meridianlink/eed9da6e-bfb9-443c-a06e-a70c3c3ab8d4) · [Find the hiring manager](https://warmada.com/job/meridianlink-data-analytics-consultant-cb450735-b818-4d4d-b825-63229cc75246?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 | [Kelly Services](https://warmada.com/companies/kelly-services?utm_source=github&utm_medium=list&utm_campaign=consulting) | TSC Consultant | United States-Alabama-Columbiana-410 East College Street | Dec 25 | [Apply](https://kellyservices.wd503.myworkdayjobs.com/corporatecareers-kellyservices-com/job/United-States-Alabama-Columbiana-410-East-College-Street/TSC-Consultant_JR100918) · [Find the hiring manager](https://warmada.com/job/kelly-services-tsc-consultant-12e52abf-48ff-4fa8-a867-bc6674db624c?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 | Panoptyc | HR Consultant for Theft Cases (Contract) | United States | Dec 24 | [Apply](https://jobs.ashbyhq.com/Panoptyc/97b5a0df-8d53-4102-ad88-ff2833a433c7) · [Find the hiring manager](https://warmada.com/job/panoptyc-hr-consultant-for-theft-cases-contract-da01a29d-4ef1-4b7a-85d5-f58c9a1517c4?utm_source=github&utm_medium=list&utm_campaign=consulting) |
 | [CannonDesign](https://warmada.com/companies/cannondesign?utm_source=github&utm_medium=list&utm_campaign=consulting) | Sr. Consultant - Smart Buildings | United States - Remote | Dec 24 | [Apply](http://www.cannondesign.com/careers/?gh_jid=8999417002) · [Find the hiring manager](https://warmada.com/job/cannondesign-sr-consultant-smart-buildings-c90db3b4-aad1-4c73-9cfa-c17f6cd9d11f?utm_source=github&utm_medium=list&utm_campaign=consulting) |
